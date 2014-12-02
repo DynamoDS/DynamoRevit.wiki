@@ -1,6 +1,6 @@
 DynamoRevit project can be built by building [DynamoRevit.2012.sln](https://github.com/DynamoDS/DynamoRevit/blob/Revit2015/src/DynamoRevit.2012.sln). This project will build Dynamo libraries and plug-in for Revit.
 This project depends on Dynamo core libraries and Revit API libraries. 
-- You can build Dynamo binaries from https://github.com/DynamoDS/Dynamo or install latest Dynamo from http://dynamobim.com/download/. 
+- You can get Dynamo binaries by making a build from https://github.com/DynamoDS/Dynamo or by installing latest Dynamo from http://dynamobim.com/download/. 
 
 - Revit API libraries can be referenced from Revit install location.
 
