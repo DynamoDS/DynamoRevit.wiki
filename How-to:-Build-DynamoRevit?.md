@@ -4,7 +4,7 @@ This project depends on Dynamo core libraries and Revit API libraries.
 
 - Revit API libraries can be referenced from Revit install location.
 
-- [CS.props](https://github.com/DynamoDS/DynamoRevit/blob/Revit2015/src/Config/CS.props) contains environment variable **_DYNAMOAPI_** and **_REVITAPI_** are used to define path for Dynamo and Revit libraries respectively.
+- [CS.props](https://github.com/DynamoDS/DynamoRevit/blob/Revit2015/src/Config/CS.props) contains environment variable **_DYNAMOAPI_** and **_REVITAPI_** to define path for Dynamo and Revit libraries respectively.
 
 - These environment variables can be overwritten by providing correct path for Dynamo and Revit libraries in [user_locals.props](https://github.com/DynamoDS/DynamoRevit/blob/Revit2015/src/Config/user_local.props)
 
