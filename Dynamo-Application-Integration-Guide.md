@@ -77,7 +77,7 @@ The underlying geometry library for Dynamo, LibG, is an ASM-backed implementatio
 For an example of a converter implementation which converts Revit geometry objects to Dynamo geometry, see the [GeometryObjectConverter](https://github.com/DynamoDS/DynamoRevit/blob/Revit2015/src/Libraries/RevitNodes/GeometryConversion/GeometryObjectConverter.cs) class.
 
 #### Units
-Dynamo is unit-less. Geometry will be created in whatever units your API provides. If you would like those units to be interpreted in a different way, for instance, in the "UI" units, your application must provide an API which gets the unit type in the interface, and provides a conversion factor, so that the conversion can be done as data goes in, and come out of, Dynamo.
+Dynamo is unit-less. Geometry will be created in whatever units your API provides. If you would like those units to be scaled, for instance, in the "UI" units, your application must provide an API which gets the unit type in the interface, and provides a conversion factor, so that the conversion can be done as data goes in, and come out of, Dynamo.
 
 For an example of unit conversion, see the [UnitConverter](https://github.com/DynamoDS/DynamoRevit/blob/Revit2015/src/Libraries/RevitNodes/GeometryConversion/UnitConverter.cs) class.
 
