@@ -2,7 +2,7 @@
 This document is for application engineers interested in building an integration with Dynamo.  It provides high level documentation of each of the pieces of the Dynamo architecture which deal with things like transaction management, element binding, and document interaction. Each component has reference example code. Most of these examples refer to the [Dynamo for Revit repository](https://github.com/DynamoDS/DynamoRevit), as it was the first application integration developed with Dynamo. But the examples can be easily extrapolated to work with other applications.
 
 ### Sections
-- [Why Do a Dynamo Integration](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#why-do-a-dynamo-integration)
+- [Why Do a Dynamo Integration?](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#why-do-a-dynamo-integration)
 - [Can My Application Integrate with Dynamo](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#can-my-application-integrate-with-dynamo)
 - [Integration Components](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#integration-components)  
   - [Dynamo Model](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#dynamo-model)  
