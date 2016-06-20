@@ -4,11 +4,11 @@ This document is for application engineers interested in building an integration
 ### Sections
 - [Why Do a Dynamo Integration](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#why-do-a-dynamo-integration)
 - [Can My Application Integrate with Dynamo](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#can-my-application-integrate-with-dynamo)
-- Integration Components(https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#integration-components)
--- [Dynamo Model](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#dynamo-model)
--- [Element Binder](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#element-binder)
--- [Element Id Lifecycle Manager](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#element-id-lifecycle-manager)
--- [Transaction Manager](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#transaction-manager)
+- [Integration Components](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#integration-components)  
+  - [Dynamo Model](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#dynamo-model)  
+  - [Element Binder](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#element-binder)  
+  - [Element Id Lifecycle Manager](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#element-id-lifecycle-manager)
+  - [Transaction Manager](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#transaction-manager)  
 
 ### Why Do a Dynamo Integration?  
 Integrating Dynamo with your application allows your users to experiment with your API using a visual programming language. By using a visual programming environment, you invite even those users who have never written source code to experiment with your API. As those users gain proficiency, and want to further extend Dynamo, they might want to try scripting in python or compiling their own "zero touch" node libraries using any .net language. Because the Dynamo Workspace is compiled to Design Script, users can also experiment with turning their nodes into code, enhancing their understanding of how code is generated from the visual programming interface.
