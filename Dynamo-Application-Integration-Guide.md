@@ -7,7 +7,7 @@ Integrating Dynamo with your application allows your users to experiment with yo
 ### Can My Application Integrate with Dynamo?
 An application can integrate with Dynamo using the components described here-in if:
 - It has a .net API. This is not a hard and fast rule as we also have a version of Dynamo that runs on the mono run-time as a service, and can therefore be called from any application on any platform. If you have a cross-platform application or web service that would like to use Dynamo as a Service, please contact @ikeough for more information.
-- Provides notifications when elements are added, removed, or modified in the document.
+- It provides notifications when elements are added, removed, or modified in the document.
 - It exposes unique ids for elements. Unique ids are required to bind nodes in Dynamo to the elements which they create.
 - It has persistent storage of elements. Dynamo handles element binding, but does not store elements for _your_ application.
 - (Optional) Allows rendering data created in Dynamo to be injected into the application's scene. This is useful for drawing transient geometry in context in your application.
