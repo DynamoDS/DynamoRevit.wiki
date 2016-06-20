@@ -10,7 +10,7 @@ This document is for application engineers interested in building an integration
   - [Element Id Lifecycle Manager](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#element-id-lifecycle-manager)
   - [Transaction Manager](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#transaction-manager)  
 - [Scheduler Thread](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#scheduler-thread)
-- [Document Event Handler](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#document-event-handler)
+- [Element Updater](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#element-updater)
 - [Elements](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#document-elements)
 - [Geometry](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#geometry)
 - [Units](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#units)
@@ -61,7 +61,11 @@ The `ISchedulerThread` interface provides the contract for classes which impleme
 
 For an example `ISchedulerThread` implementation see Dynamo for Revit's [RevitSchedulerThread](https://github.com/DynamoDS/DynamoRevit/blob/Revit2015/src/Libraries/RevitServices/Threading/RevitSchedulerThread.cs) class.
 
-#### Document Event Handler
+#### Element Updater
+The element updater is a class which listens for document modification events from the application and raises corresponding events in Dynamo.
+- Supports element addition, modification, and deletion.
+
+For an example of an element updater, see the [RevitServicesUpdater](https://github.com/DynamoDS/DynamoRevit/blob/Revit2015/src/Libraries/RevitServices/Elements/ModelUpdater.cs)class.
 
 #### Elements
 The `Element` class is a wrapper for an underlying base class representing an object in your document. 
