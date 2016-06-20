@@ -67,18 +67,19 @@ For an example `ISchedulerThread` implementation see Dynamo for Revit's [RevitSc
 The `Element` class is a wrapper for an underlying base class representing an object in your document. 
 - Element classes provide application-integration, like element binding, and transaction manager in the base class.
 - Element classes wrap your APIs' constructors in static constructor methods.
--- Makes node names more "dynamo-like" (i.e. Point.ByCoordinates).
--- Adds error handling logic before the API constructor method is called to reduce fragility when called from the graph.
+  - Makes node names more "dynamo-like" (i.e. Point.ByCoordinates).  
+  - Adds error handling logic before the API constructor method is called to reduce fragility when called from the graph.  
 - Allows for auto-generation of node libraries which use the shared based class. For a proposal on auto-wrapping an API see https://github.com/DynamoDS/DynamoRevit/issues/975.
 
 #### Geometry
-The underlying geometry library for Dynamo, LibG, is an ASM-backed implementation of `ProtoGeometry`. In order to normalize geometry that is used in Dynamo, Dynamo converts geometry from your application's geometry library type into a ProtoGeometry equivalent.
+The underlying geometry library for Dynamo, LibG, is an ASM-backed implementation of `ProtoGeometry`. In order to normalize geometry that is used in Dynamo, Dynamo converts geometry from your application's geometry library type into a ProtoGeometry equivalent. Your application must have APIs for building things like brep surfaces, and solids, or have an ability to ingest native ASM geometry.
 
 For an example of a converter implementation which converts Revit geometry objects to Dynamo geometry, see the [GeometryObjectConverter](https://github.com/DynamoDS/DynamoRevit/blob/Revit2015/src/Libraries/RevitNodes/GeometryConversion/GeometryObjectConverter.cs) class.
 
 #### Units
-Dynamo is unit-less. Geometry will be created in whatever units your API provides. If you would like those units to be interpreted in a different way, you must provide an API which gets the unit type in the interface, and provides a conversion factor, so that the conversion can be done as data goes in, and come out of, Dynamo.
+Dynamo is unit-less. Geometry will be created in whatever units your API provides. If you would like those units to be interpreted in a different way, for instance, in the "UI" units, your application must provide an API which gets the unit type in the interface, and provides a conversion factor, so that the conversion can be done as data goes in, and come out of, Dynamo.
 
+For an example of unit conversion, see the [UnitConverter](https://github.com/DynamoDS/DynamoRevit/blob/Revit2015/src/Libraries/RevitNodes/GeometryConversion/UnitConverter.cs) class.
 
 
 
