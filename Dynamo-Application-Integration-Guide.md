@@ -1,5 +1,5 @@
 ### Who Is This Document For?  
-This document is for application engineers interested in building an integration with Dynamo.  It provides high level documentation of each of the pieces of the Dynamo architecture which deal with things like transaction management, element binding, and document interaction. For in-depth documentation and examples of how each of these work, please refer to the source code in the [Dynamo for Revit repository](https://github.com/DynamoDS/DynamoRevit).
+This document is for application engineers interested in building an integration with Dynamo.  It provides high level documentation of each of the pieces of the Dynamo architecture which deal with things like transaction management, element binding, and document interaction. Each component has reference example code. Most of these examples refer to the [Dynamo for Revit repository](https://github.com/DynamoDS/DynamoRevit), as it was the first application integration developed with Dynamo. But the examples can be easily extrapolated to work with other applications.
 
 ### Why Do a Dynamo Integration?  
 Integrating Dynamo with your application allows your users to experiment with your API using a visual programming language. By using a visual programming environment, you invite even those users who have never written source code to experiment with your API. As those users gain proficiency, and want to further extend Dynamo, they might want to try scripting in python or compiling their own "zero touch" node libraries using any .net language. Because the Dynamo Workspace is compiled to Design Script, users can also experiment with turning their nodes into code, enhancing their understanding of how code is generated from the visual programming interface.
@@ -58,7 +58,12 @@ The `Element` class is a wrapper for an underlying base class representing an ob
 - Allows for auto-generation of node libraries which use the shared based class. For a proposal on auto-wrapping an API see https://github.com/DynamoDS/DynamoRevit/issues/975.
 
 #### Geometry
+The underlying geometry library for Dynamo, LibG, is an ASM-backed implementation of `ProtoGeometry`. In order to normalize geometry that is used in Dynamo, Dynamo converts geometry from your application's geometry library type into a ProtoGeometry equivalent.
 
+For an example of a converter implementation which converts Revit geometry objects to Dynamo geometry, see the [GeometryObjectConverter](https://github.com/DynamoDS/DynamoRevit/blob/Revit2015/src/Libraries/RevitNodes/GeometryConversion/GeometryObjectConverter.cs) class.
+
+#### Units
+Dynamo is unit-less. Geometry will be created in whatever units your API provides. If you would like those units to be interpreted in a different way, you must provide an API which gets the unit type in the interface, and provides a conversion factor, so that the conversion can be done as data goes in, and come out of, Dynamo.
 
 
 
