@@ -49,8 +49,15 @@ For an example `ISchedulerThread` implementation see Dynamo for Revit's [RevitSc
 
 #### Document Event Handler
 
-#### Element Wrapper
+#### Elements
+The `Element` class is a wrapper for an underlying base class representing an object in your document. 
+- Element classes provide application-integration, like element binding, and transaction manager in the base class.
+- Element classes wrap your APIs' constructors in static constructor methods.
+-- Makes node names more "dynamo-like" (i.e. Point.ByCoordinates).
+-- Adds error handling logic before the API constructor method is called to reduce fragility when called from the graph.
+- Allows for auto-generation of node libraries which use the shared based class. For a proposal on auto-wrapping an API see https://github.com/DynamoDS/DynamoRevit/issues/975.
 
+#### Geometry
 
 
 
