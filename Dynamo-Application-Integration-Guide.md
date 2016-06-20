@@ -9,6 +9,11 @@ This document is for application engineers interested in building an integration
   - [Element Binder](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#element-binder)  
   - [Element Id Lifecycle Manager](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#element-id-lifecycle-manager)
   - [Transaction Manager](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#transaction-manager)  
+- [Scheduler Thread](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#scheduler-thread)
+- [Document Event Handler](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#document-event-handler)
+- [Elements](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#document-elements)
+- [Geometry](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#geometry)
+- [Units](https://github.com/DynamoDS/DynamoRevit/wiki/Dynamo-Application-Integration-Guide#units)
 
 ### Why Do a Dynamo Integration?  
 Integrating Dynamo with your application allows your users to experiment with your API using a visual programming language. By using a visual programming environment, you invite even those users who have never written source code to experiment with your API. As those users gain proficiency, and want to further extend Dynamo, they might want to try scripting in python or compiling their own "zero touch" node libraries using any .net language. Because the Dynamo Workspace is compiled to Design Script, users can also experiment with turning their nodes into code, enhancing their understanding of how code is generated from the visual programming interface.
@@ -49,7 +54,7 @@ The `TransactionManager` class is a singleton which is responsible for opening a
 
 For an example, see Dynamo for Revit's [TransactionManager](https://github.com/DynamoDS/DynamoRevit/blob/Revit2015/src/Libraries/RevitServices/Transactions/TransactionManager.cs) class. 
 
-#### Scheduler and the Scheduler Thread
+#### Scheduler Thread
 The `ISchedulerThread` interface provides the contract for classes which implement threading logic for Dynamo. 
 - When Dynamo is running in "stand alone" mode, the scheduler creates a thread to be used by an `ISchedulerThread` implementation. This allows for execution to be on a separate thread from the UI.
 - When running in an application like Revit, where API calls are only permitted on the application's main thread, an `ISchedulerThread` implementation can be made to use that thread.
